@@ -8,3 +8,7 @@ You can use the menu to your right to navigate the help information.
 - [Withdrawals & Deposits](https://github.com/jaggedsoft/php-binance-api/wiki/3.-Withdrawals-&-deposits)
 - [Config & Proxy usage](https://github.com/jaggedsoft/php-binance-api/wiki/5.-$HOME-Config-(API---Proxy))
 - [Basic stats](https://github.com/jaggedsoft/php-binance-api/wiki/6.-Basic-stats)
+
+#### Supplemental documentation
+You can find, html, xml, pdf, rtf and man page documentation formats [here for download](https://github.com/jaggedsoft/php-binance-api/archive/gh-pages.zip).
+They are provided by doxygen and as such only as good as the code commenting.  Improvements always welcome :)
