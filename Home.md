@@ -1,5 +1,3 @@
-Hi,
-
 Welcome to our help and getting started pages.
 
 You can use the menu to your right to navigate the help information.
