@@ -1,6 +1,8 @@
 Hi,
 
-Welcome to our help and getting started pages, you can use the menu to your right to navigate the help information.
+Welcome to our help and getting started pages.
+
+You can use the menu to your right to navigate the help information.
 
 - [Installation](https://github.com/jaggedsoft/php-binance-api/wiki/0.-Installation)
 - [Getting Started](https://github.com/jaggedsoft/php-binance-api/wiki/1.-Getting-Started)
