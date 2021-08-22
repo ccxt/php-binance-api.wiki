@@ -1,5 +1,5 @@
 # Can I use this PHP library for binance.us?
-Most of the functions should work, although this library is written for binance.com. Modify the addresses in the first lines of the php source file.
+Most of the functions should work, although this library is written for binance.com. Modify the addresses in the first lines of the php source file and of course create your API keys on binance.us and not on binance.com.
 See discussion on [#362](https://github.com/jaggedsoft/php-binance-api/issues/362)
 
 # Can I use this PHP library for trbinance.com?
