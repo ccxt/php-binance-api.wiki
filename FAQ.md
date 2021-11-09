@@ -5,5 +5,8 @@ See discussion on [#362](https://github.com/jaggedsoft/php-binance-api/issues/36
 # Can I use this PHP library for trbinance.com?
 It seems not, please refer to the discussion on [#380](https://github.com/jaggedsoft/php-binance-api/issues/380)
 
-# Some assets like KP3R, HOT, HEGIC do not give a BTC value in the balance
+# Some assets like KP3R, HOT, HEGIC do not give a BTC value in the balance.
 Only assets that are on the BTC market have a BTC value and there are no HOTBTC or HEGICBTC symbols. See [#339](https://github.com/jaggedsoft/php-binance-api/issues/339) with some PHP code examples to work around this.
+
+# How to get the HTTP headers after running a command?
+You could get all headers or just the currently used weight. See [#454](https://github.com/jaggedsoft/php-binance-api/issues/454) for an example.
