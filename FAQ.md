@@ -10,3 +10,7 @@ Only assets that are on the BTC market have a BTC value and there are no HOTBTC 
 
 # How to get the HTTP headers after running a command?
 You could get all headers or just the currently used weight. See [#454](https://github.com/jaggedsoft/php-binance-api/issues/454) for an example.
+
+# How can I fix my LOT_SIZE error?
+First of all, instead of a buy (or sell), maybe you are looking for marketQuoteBuy (or marketQuoteSell)? If you want to buy BNBBUSD for an amount of 50 BUSD, then go for marketQuoteBuy! 
+If you need to program things yourself, have a look at [#23](https://github.com/jaggedsoft/node-binance-api/issues/23) for more info and even some code in the comments that might help you out.
